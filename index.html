@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Just Do It.</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="theme-toggle">
+    <button onclick="setTheme('light')" title="Light">☀️</button>
+    <button onclick="setTheme('dark')" title="Dark">🌙</button>
+    <button onclick="setTheme('blue')" title="Blue">🔵</button>
+  </div>
+
+  <div class="container">
+    <h1>Just do it.</h1>
+
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Add a task..."/>
+      <input type="date" id="dueDate"/>
+      <select id="priority">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+      <button id="addTaskBtn">I Got This!</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <!-- Edit Modal -->
+  <div id="editModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <h3>Edit Task</h3>
+      <input type="text" id="editText" placeholder="Task"/>
+      <input type="date" id="editDueDate"/>
+      <select id="editPriority">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+      <div class="modal-actions">
+        <button id="cancelEdit" class="btn-secondary">Cancel</button>
+        <button id="saveEdit" class="btn-primary">Save</button>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <p>Made with 💖 by Riya Kadam</p>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+ 
